@@ -6,16 +6,17 @@ var loadscene = new Phaser.Class({
     },
     configs: [],
 	preload: function () {
-        var charpath = "/assets/char/"
+        var basepath = '/cheatfighter'
+        var charpath = basepath + "/assets/char/"
         this.load.multiatlas('ryu', charpath + 'ryu/ryu.json', charpath + 'ryu');
         this.load.multiatlas('ken', charpath + 'ken/ken.json', charpath + 'ken');
-        this.load.script('p1-config', 'config/char/ryu.js');
-        this.load.script('p2-config', 'config/char/ken.js');
-        this.load.script('fx-config', 'config/effects/effect.js');
-        this.load.image('base', '../assets/stages/ground.png');
-        this.load.image('white_spark', '/assets/particles/white.png');
+        this.load.script('p1-config', basepath + '/config/char/ryu.js');
+        this.load.script('p2-config', basepath + '/config/char/ken.js');
+        this.load.script('fx-config', basepath + '/config/effects/effect.js');
+        this.load.image('base', basepath + '/assets/stages/ground.png');
+        this.load.image('white_spark', basepath + '/assets/particles/white.png');
 
-        var fxpath = "/assets/effects/"
+        var fxpath = basepath + "/assets/effects/"
         var fx = ['dizzies', 'fire_ice_shock', 'fireballs','ground','hitsparks','misc','shadow','superart']
         for (var i = 0; i < fx.length; i++) {
             this.load.multiatlas(fx[i], fxpath + fx[i] + '/' + fx[i] + '.json', fxpath + fx[i] )
