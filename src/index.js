@@ -14,7 +14,7 @@ var game = new Phaser.Game({
         height: 600
     },
 	input: { gamepad: true },
-    physics: { default: 'arcade', arcade: { gravity: { y: 650 }, debug: true } },
+    physics: { default: 'arcade', arcade: { gravity: { y: 650 }, debug: false } },
     dom: { createContainer: true },
 	scene: [loadscene, mainscene, hudscene, resultscene]
 });

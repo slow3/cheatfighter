@@ -25,7 +25,7 @@ var Container = new Phaser.Class({
             this.setSize(config.width, 1);      
             scene.add.existing(this);  
             scene.physics.add.existing(this);   
-            this.body.debugShowBody = true
+            this.body.debugShowBody = false
             this.body.debugBodyColor = 0xffffff
             this.body.setOffset(0, 50)
             this.body.setCollideWorldBounds(true);
